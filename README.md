@@ -9,13 +9,13 @@ Sitio estático personal construido con HTML, CSS y JavaScript, desplegado en Ve
 - `index.html`: estructura y metadatos.
 - `css/styles.css`: estilos, temas y diseño responsive.
 - `js/main.js`: carga de datos, renderizado e interacciones.
-- `data/data.json`: fuente editable del contenido.
+- `data/i18n/`: contenido editable en español, inglés y portugués.
 - `assets/`: recursos visuales.
 - `docs/`: estado y arquitectura vigentes.
 
 ## Desarrollo local
 
-El sitio debe servirse por HTTP porque `js/main.js` carga `data/data.json` mediante `fetch()`.
+El sitio debe servirse por HTTP porque `js/main.js` carga `data/i18n/{lang}.json` mediante `fetch()`.
 
 En Windows:
 

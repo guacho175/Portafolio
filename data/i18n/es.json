@@ -329,6 +329,30 @@
       "cta": "Ver sitio"
     },
     {
+      "titulo": "Muebles Carmona",
+      "badge": "Cliente web",
+      "estado": "Landing comercial",
+      "descripcion": "Landing page para un negocio de muebles a medida en La Serena y Coquimbo. Presenta trabajos realizados en cocinas, clósets, muebles bajo escalera y racks.",
+      "impacto": "Permite explorar una galería de proyectos y coordinar por WhatsApp o Facebook una visita para tomar medidas y preparar la cotización.",
+      "visual": "cliente",
+      "visual_labels": [
+        "Galería de proyectos",
+        "Visitas para cotizar",
+        "WhatsApp"
+      ],
+      "tags": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Vercel",
+        "WhatsApp"
+      ],
+      "repo_url": "",
+      "demo_url": "https://muebles-carmona.vercel.app/",
+      "cta": "Ver sitio"
+    },
+    {
       "titulo": "Peritaje Social Familia",
       "badge": "Cliente web",
       "estado": "Landing profesional",
@@ -525,7 +549,8 @@
         "Arquitectura cliente-servidor"
       ],
       "repo_url": "",
-      "demo_url": ""
+      "demo_url": "https://brujuladigital.galindezdev.lat/",
+      "cta": "Ver sitio"
     }
   ],
   "skills": [

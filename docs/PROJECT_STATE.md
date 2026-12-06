@@ -12,7 +12,7 @@
 ## Stack
 
 - HTML, CSS y JavaScript vanilla.
-- Contenido estructurado en `data/data.json`.
+- Fichas de proyectos, enlaces públicos y textos localizados en `data/i18n/{lang}.json`.
 - Python 3 únicamente para el servidor local de desarrollo.
 - Web3Forms como servicio externo para el formulario de contacto.
 - Fuentes de Google y Microsoft Clarity cargadas desde el cliente.

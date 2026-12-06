@@ -329,6 +329,30 @@
       "cta": "View site"
     },
     {
+      "titulo": "Muebles Carmona",
+      "badge": "Web client",
+      "estado": "Business landing page",
+      "descripcion": "Landing page for a custom furniture business in La Serena and Coquimbo. It showcases completed kitchens, closets, under-stair units, and TV stands.",
+      "impacto": "Visitors can browse a project gallery and arrange a visit via WhatsApp or Facebook for measurements and a quote.",
+      "visual": "cliente",
+      "visual_labels": [
+        "Project gallery",
+        "Visits for quotes",
+        "WhatsApp"
+      ],
+      "tags": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Vercel",
+        "WhatsApp"
+      ],
+      "repo_url": "",
+      "demo_url": "https://muebles-carmona.vercel.app/",
+      "cta": "View site"
+    },
+    {
       "titulo": "Peritaje Social Familia",
       "badge": "Web client",
       "estado": "Professional landing",
@@ -525,7 +549,8 @@
         "Client-server architecture"
       ],
       "repo_url": "",
-      "demo_url": ""
+      "demo_url": "https://brujuladigital.galindezdev.lat/",
+      "cta": "View site"
     }
   ],
   "skills": [
